@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pytest_archon للغة APL
 
 مكتبة pytest_archon للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_archon`.
